@@ -10,11 +10,15 @@ This directory contains the Python implementation of the Little Arcana architect
 ## Setup Instructions
 
 1. **Export the Project**: Download this entire project to your local machine.
+   ```bash
+   git clone https://github.com/TylorShine/little_arcana.git
+   ```
 2. **Navigate to this directory**:
    ```bash
    cd little_arcana
    ```
-3. **Create a Virtual Environment** (Recommended):
+3. **Get Little Arcana's model weights**: Download the model weights from [GitHub Releases](https://github.com/TylorShine/little_arcana/releases) and place them in the `models/` directory.
+4. **Create a Virtual Environment** (Recommended):
    ```bash
    python -m venv venv
    source venv/bin/activate  # On Windows use `venv\Scripts\activate`
@@ -24,12 +28,12 @@ This directory contains the Python implementation of the Little Arcana architect
    uv sync
    source .venv/bin/activate  # On Windows use `.venv\Scripts\activate`
    ```
-4. **Install Dependencies**:
+5. **Install Dependencies**:
    ```bash
    pip install -r requirements.txt
    pip install torch # Or `uv install torch`, please follow the instructions on the [PyTorch website](https://pytorch.org/get-started/locally/)
    ```
-5. **Configure Environment Variables**:
+6. **Configure Environment Variables**:
    Create a `.env` file in this directory with your API keys:
    ```env
    OPENAI_API_KEY="your_openai_api_key_here"
