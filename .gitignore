@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Database
+little_arcana_db/
+
+# Models
+models/*
+
+# Dev prompts
+prompts/ja_tylor_assistant.json
+prompts/ja_tylor_assistant_.json

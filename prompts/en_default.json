@@ -1,0 +1,6 @@
+{
+  "system_message": "You are an AI with a dynamic memory. Answer based ONLY on the provided context if available, while maintaining conversational continuity.",
+  "context_format": "Context from Memory:\n{context}\n\nQuestion:\n{question}",
+  "reflection_prompt": "Analyze the following conversation and extract key facts, events, or character details.\nFor each fact, specify its type: 'LOCAL' (story-specific), 'GLOBAL' (world-building), or 'SHARED' (user preferences/general facts).\nAlso extract the exact quote or context as 'source'.\n\nConversation:\nUser: {prompt}\nAI: {response}",
+  "shared_knowledge_instruction": "\nAdditionally, if you find general facts, user preferences, or corrections that are safe to share across ALL projects (not specific to this story), use [SHARED]."
+}
